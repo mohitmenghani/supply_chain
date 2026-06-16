@@ -1,0 +1,389 @@
+{
+  "nodes": [
+    {
+      "id": "SUP-001",
+      "name": "Acme Electronics",
+      "country": "China",
+      "reliability": 0.92,
+      "capacity": 5000,
+      "lead_time_days": 14,
+      "cost_index": 1.0,
+      "risk_score": 0.35,
+      "tier": 1
+    },
+    {
+      "id": "SUP-002",
+      "name": "Global Parts Co",
+      "country": "Taiwan",
+      "reliability": 0.88,
+      "capacity": 3000,
+      "lead_time_days": 21,
+      "cost_index": 1.2,
+      "risk_score": 0.4,
+      "tier": 1
+    },
+    {
+      "id": "SUP-003",
+      "name": "FastShip Logistics",
+      "country": "USA",
+      "reliability": 0.95,
+      "capacity": 8000,
+      "lead_time_days": 7,
+      "cost_index": 1.8,
+      "risk_score": 0.15,
+      "tier": 1
+    },
+    {
+      "id": "SUP-004",
+      "name": "Euro Components",
+      "country": "Germany",
+      "reliability": 0.97,
+      "capacity": 2000,
+      "lead_time_days": 18,
+      "cost_index": 2.1,
+      "risk_score": 0.1,
+      "tier": 1
+    },
+    {
+      "id": "SUP-005",
+      "name": "Pacific Mfg",
+      "country": "Japan",
+      "reliability": 0.9,
+      "capacity": 4000,
+      "lead_time_days": 16,
+      "cost_index": 1.5,
+      "risk_score": 0.25,
+      "tier": 1
+    },
+    {
+      "id": "SUP-006",
+      "name": "Delta Chemicals",
+      "country": "India",
+      "reliability": 0.85,
+      "capacity": 6000,
+      "lead_time_days": 12,
+      "cost_index": 0.9,
+      "risk_score": 0.45,
+      "tier": 2
+    },
+    {
+      "id": "SUP-007",
+      "name": "Metro Packaging",
+      "country": "USA",
+      "reliability": 0.93,
+      "capacity": 9000,
+      "lead_time_days": 5,
+      "cost_index": 1.3,
+      "risk_score": 0.2,
+      "tier": 2
+    },
+    {
+      "id": "SUP-008",
+      "name": "Atlas Raw Materials",
+      "country": "Brazil",
+      "reliability": 0.78,
+      "capacity": 7000,
+      "lead_time_days": 30,
+      "cost_index": 0.7,
+      "risk_score": 0.55,
+      "tier": 2
+    },
+    {
+      "id": "SUP-009",
+      "name": "NorthStar Textiles",
+      "country": "Vietnam",
+      "reliability": 0.82,
+      "capacity": 4500,
+      "lead_time_days": 25,
+      "cost_index": 0.8,
+      "risk_score": 0.5,
+      "tier": 2
+    },
+    {
+      "id": "SUP-010",
+      "name": "Quality Foods Intl",
+      "country": "Mexico",
+      "reliability": 0.89,
+      "capacity": 3500,
+      "lead_time_days": 8,
+      "cost_index": 1.1,
+      "risk_score": 0.3,
+      "tier": 2
+    },
+    {
+      "id": "SUP-011",
+      "name": "Omega Semiconductors",
+      "country": "South Korea",
+      "reliability": 0.96,
+      "capacity": 1500,
+      "lead_time_days": 20,
+      "cost_index": 2.5,
+      "risk_score": 0.15,
+      "tier": 1
+    },
+    {
+      "id": "SUP-012",
+      "name": "Sunrise Electronics",
+      "country": "China",
+      "reliability": 0.8,
+      "capacity": 6000,
+      "lead_time_days": 18,
+      "cost_index": 0.95,
+      "risk_score": 0.55,
+      "tier": 3
+    },
+    {
+      "id": "SUP-013",
+      "name": "Caribbean Components",
+      "country": "Colombia",
+      "reliability": 0.75,
+      "capacity": 2000,
+      "lead_time_days": 35,
+      "cost_index": 0.85,
+      "risk_score": 0.6,
+      "tier": 3
+    }
+  ],
+  "edges": [
+    {
+      "from": "SUP-008",
+      "to": "SKU-ELEC-001",
+      "type": "primary",
+      "annual_volume": 18090,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-004",
+      "to": "SKU-ELEC-001",
+      "type": "alternate",
+      "annual_volume": 2654,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-011",
+      "to": "SKU-ELEC-001",
+      "type": "alternate",
+      "annual_volume": 4785,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-004",
+      "to": "SKU-ELEC-002",
+      "type": "primary",
+      "annual_volume": 24356,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-007",
+      "to": "SKU-ELEC-002",
+      "type": "alternate",
+      "annual_volume": 1813,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-008",
+      "to": "SKU-ELEC-002",
+      "type": "alternate",
+      "annual_volume": 822,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-009",
+      "to": "SKU-ELEC-003",
+      "type": "primary",
+      "annual_volume": 36500,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-008",
+      "to": "SKU-ELEC-003",
+      "type": "alternate",
+      "annual_volume": 3208,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-004",
+      "to": "SKU-ELEC-003",
+      "type": "alternate",
+      "annual_volume": 2421,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-001",
+      "to": "SKU-MECH-001",
+      "type": "primary",
+      "annual_volume": 10832,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-002",
+      "to": "SKU-MECH-001",
+      "type": "alternate",
+      "annual_volume": 1404,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-012",
+      "to": "SKU-MECH-001",
+      "type": "alternate",
+      "annual_volume": 4547,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-003",
+      "to": "SKU-MECH-002",
+      "type": "primary",
+      "annual_volume": 9918,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-002",
+      "to": "SKU-MECH-002",
+      "type": "alternate",
+      "annual_volume": 1329,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-010",
+      "to": "SKU-MECH-002",
+      "type": "alternate",
+      "annual_volume": 2596,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-011",
+      "to": "SKU-CHEM-001",
+      "type": "primary",
+      "annual_volume": 24400,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-004",
+      "to": "SKU-CHEM-001",
+      "type": "alternate",
+      "annual_volume": 2663,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-008",
+      "to": "SKU-CHEM-001",
+      "type": "alternate",
+      "annual_volume": 4303,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-001",
+      "to": "SKU-CHEM-002",
+      "type": "primary",
+      "annual_volume": 7585,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-003",
+      "to": "SKU-CHEM-002",
+      "type": "alternate",
+      "annual_volume": 2880,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-004",
+      "to": "SKU-CHEM-002",
+      "type": "alternate",
+      "annual_volume": 3450,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-011",
+      "to": "SKU-PACK-001",
+      "type": "primary",
+      "annual_volume": 12595,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-006",
+      "to": "SKU-PACK-001",
+      "type": "alternate",
+      "annual_volume": 1278,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-007",
+      "to": "SKU-PACK-001",
+      "type": "alternate",
+      "annual_volume": 875,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-001",
+      "to": "SKU-PACK-002",
+      "type": "primary",
+      "annual_volume": 47414,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-004",
+      "to": "SKU-PACK-002",
+      "type": "alternate",
+      "annual_volume": 1896,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-012",
+      "to": "SKU-PACK-002",
+      "type": "alternate",
+      "annual_volume": 3192,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-006",
+      "to": "SKU-FOOD-001",
+      "type": "primary",
+      "annual_volume": 22583,
+      "contract_end": "2025-12-31",
+      "active": true
+    },
+    {
+      "from": "SUP-009",
+      "to": "SKU-FOOD-001",
+      "type": "alternate",
+      "annual_volume": 1261,
+      "contract_end": "2025-06-30",
+      "active": false
+    },
+    {
+      "from": "SUP-011",
+      "to": "SKU-FOOD-001",
+      "type": "alternate",
+      "annual_volume": 3552,
+      "contract_end": "2025-06-30",
+      "active": false
+    }
+  ]
+}
